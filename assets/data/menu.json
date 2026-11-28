@@ -25,6 +25,15 @@
           "imageAlt": "Artichokes in Olive Oil"
         },
         {
+          "token": "GNIIS6KGLXJ6UK5445FZA4FG",
+          "name": "Avakado With Cheese",
+          "description": "",
+          "price": "12.99",
+          "modifiers": [],
+          "image": "",
+          "imageAlt": "Avakado With Cheese"
+        },
+        {
           "token": "J7X3RFVKIHUAVYB2N6PKCPIS",
           "name": "Avocado with Cheese",
           "description": "Avocado with olive oil, lemon juice, green onions, dill, feta cheese, and pine nuts.",
